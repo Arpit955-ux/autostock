@@ -1,0 +1,15 @@
+# Database (local only — regenerated on deploy)
+autostock.db
+
+# Secrets
+.env
+*.env
+secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
